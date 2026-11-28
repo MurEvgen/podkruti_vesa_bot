@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://pandaily.com/shandong-future-robot-hit-vy150-4500m-deep-sea-rov-south-china-sea",
     "https://spectrum.ieee.org/alternatives-to-animal-testing",
     "https://www.qbitai.com/2026/09/499246.html",
     "https://3dnews.ru/1149239",
@@ -499,9 +498,10 @@
     "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
     "http://www.geekpark.net/news/374621",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
   ],
   "ai_index": 1,
   "tech_index": 1,
-  "category": "ai"
+  "category": "tech"
 }
