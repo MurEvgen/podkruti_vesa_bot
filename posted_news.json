@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://spectrum.ieee.org/alternatives-to-animal-testing",
     "https://www.qbitai.com/2026/09/499246.html",
     "https://3dnews.ru/1149239",
     "https://www.infoq.cn/article/z9VP6ZQ3vCxTrk1VdU5D?utm_source=rss&utm_medium=article",
@@ -499,9 +498,10 @@
     "http://www.geekpark.net/news/374621",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
   ],
-  "ai_index": 1,
-  "tech_index": 1,
-  "category": "tech"
+  "ai_index": 2,
+  "tech_index": 2,
+  "category": "ai"
 }
