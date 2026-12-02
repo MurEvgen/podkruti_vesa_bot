@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.chinatechnews.com/2026/09/30/129969-chinas-elite-universities-double-down-on-ai-leadership-as-global-educators-race-to-adapt",
     "https://the-decoder.com/uk-ai-security-institute-finds-gpt-6-astras-rogue-attack-rate-jumped-fivefold-over-its-predecessor/",
     "https://www.scmp.com/tech/tech-trends/article/3369301/chinas-deepseek-open-sources-tools-help-huawei-chips-supplant-nvidia-ai?utm_source=rss_feed",
     "https://arxiv.org/abs/2609.35799",
@@ -499,9 +498,10 @@
     "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337",
     "https://huggingface.co/blog/video-trainium3",
     "https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349",
-    "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+    "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+    "https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data/"
   ],
-  "ai_index": 4,
-  "tech_index": 4,
-  "category": "tech"
+  "ai_index": 5,
+  "tech_index": 5,
+  "category": "ai"
 }
