@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://36kr.com/p/3994346489084932?f=rss",
     "https://arxiv.org/abs/2609.35833",
     "https://36kr.com/p/4005358837076101?f=rss",
     "https://techcrunch.com/2026/09/29/america-gov-gets-really-weird-when-you-ask-it-about-minecraft-but-its-not-a-glitch/",
@@ -499,9 +498,10 @@
     "https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data/",
     "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
     "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
-    "https://arxiv.org/abs/2612.04372"
+    "https://arxiv.org/abs/2612.04372",
+    "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/"
   ],
-  "ai_index": 6,
-  "tech_index": 6,
-  "category": "tech"
+  "ai_index": 7,
+  "tech_index": 7,
+  "category": "ai"
 }
