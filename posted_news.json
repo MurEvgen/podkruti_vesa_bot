@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.ithome.com/1/008/806.htm",
     "https://techcrunch.com/2026/09/29/the-internet-is-convinced-elon-musks-xai-trolled-openais-dots-launch/",
     "http://www.geekpark.net/news/372005",
     "https://openai.com/index/devday-2026-recap",
@@ -499,9 +498,10 @@
     "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
     "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "https://www.eetimes.com/teaching-robots-to-read-the-room/",
-    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "https://www.extremetech.com/computing/vibe-coded-nvidia-driver-unlocks-vram-performance-extra-features"
   ],
-  "ai_index": 8,
-  "tech_index": 8,
-  "category": "tech"
+  "ai_index": 9,
+  "tech_index": 9,
+  "category": "ai"
 }
