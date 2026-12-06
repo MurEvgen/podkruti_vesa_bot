@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "http://www.geekpark.net/news/372005",
     "https://openai.com/index/devday-2026-recap",
     "https://techcrunch.com/2026/09/29/apple-pay-set-to-launch-in-india-with-axis-bank-today-sources-say/",
     "https://the-decoder.com/anthropic-says-zhipus-open-weight-glm-5-3-nearly-matches-claude-mythos-preview-at-building-exploits/",
@@ -499,9 +498,10 @@
     "https://www.eetimes.com/teaching-robots-to-read-the-room/",
     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
     "https://www.extremetech.com/computing/vibe-coded-nvidia-driver-unlocks-vram-performance-extra-features",
-    "https://neurohive.io/ru/novosti/qwen4-35b-a3b/"
+    "https://neurohive.io/ru/novosti/qwen4-35b-a3b/",
+    "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
   ],
-  "ai_index": 9,
-  "tech_index": 9,
-  "category": "tech"
+  "ai_index": 10,
+  "tech_index": 10,
+  "category": "ai"
 }
