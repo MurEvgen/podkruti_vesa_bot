@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://the-decoder.com/anthropic-says-zhipus-open-weight-glm-5-3-nearly-matches-claude-mythos-preview-at-building-exploits/",
     "https://arstechnica.com/security/2026/09/cloudflare-plans-to-issue-quantum-safe-tls-certificates/",
     "https://the-decoder.com/google-is-paying-almost-no-publishers-almost-nothing-for-content-used-in-ai-answers/",
     "https://tech.eu/2026/09/30/ais-6-percent-problem/",
@@ -499,9 +498,10 @@
     "https://neurohive.io/ru/novosti/qwen4-35b-a3b/",
     "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
     "https://habr.com/ru/articles/1116672/?utm_campaign=1116672&utm_source=habrahabr&utm_medium=rss",
-    "https://phys.org/news/2026-12-ion-detector-mimics-unruh-effect.html"
+    "https://phys.org/news/2026-12-ion-detector-mimics-unruh-effect.html",
+    "https://pandaily.com/infix-v1-open-weight-moe-pace-training-paradigm"
   ],
   "ai_index": 11,
   "tech_index": 11,
-  "category": "ai"
+  "category": "tech"
 }
