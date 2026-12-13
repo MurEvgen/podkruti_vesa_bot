@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://techcrunch.com/2026/09/30/meta-disputes-claim-that-muse-read-a-users-private-messages-without-permission/",
     "https://semiengineering.com/e-series-gpu-ip-the-first-step-towards-converged-acceleration/",
     "https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/",
     "https://www.eetimes.com/tsmcs-3-nm-ramp-looks-different-in-historical-context/",
@@ -499,9 +498,10 @@
     "https://openai.com/index/investing-in-san-francisco-housing",
     "https://www.chinatechnews.com/2026/12/11/134800-global-researchers-gather-in-central-china-to-tackle-post-quantum-cryptography-ai-agent-security-and-blockchain-governance",
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators"
+    "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators",
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
   ],
   "ai_index": 16,
   "tech_index": 16,
-  "category": "ai"
+  "category": "tech"
 }
