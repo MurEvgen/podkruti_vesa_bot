@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.therobotreport.com/robot-report-parent-arrowfly-launches-ai-for-engineers-platform-events-engineers-navigating-ai/",
     "https://techcrunch.com/2026/09/30/meta-disputes-claim-that-muse-read-a-users-private-messages-without-permission/",
     "https://semiengineering.com/e-series-gpu-ip-the-first-step-towards-converged-acceleration/",
     "https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/",
@@ -499,9 +498,10 @@
     "https://www.ixbt.com/news/2026/12/10/gorazdo-tonse-apple-watch-i-rabotaiut-s-razy-dolse-huawei-predstavila-tonkie-casy-na-mirovom-rynke.html",
     "https://openai.com/index/investing-in-san-francisco-housing",
     "https://www.chinatechnews.com/2026/12/11/134800-global-researchers-gather-in-central-china-to-tackle-post-quantum-cryptography-ai-agent-security-and-blockchain-governance",
-    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators"
   ],
-  "ai_index": 15,
-  "tech_index": 15,
-  "category": "tech"
+  "ai_index": 16,
+  "tech_index": 16,
+  "category": "ai"
 }
