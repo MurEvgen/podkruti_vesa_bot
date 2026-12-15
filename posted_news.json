@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/",
     "https://www.eetimes.com/tsmcs-3-nm-ramp-looks-different-in-historical-context/",
     "https://www.theverge.com/ai-artificial-intelligence/1002779/openai-dots-meta-muse-ai-agents-hardware-devices",
     "https://www.extremetech.com/gaming/could-sony-japans-anti-scalper-technique-actually-protect-the-ps5-pro",
@@ -499,9 +498,10 @@
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
     "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators",
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "https://36kr.com/p/4111778880292612?f=rss"
+    "https://36kr.com/p/4111778880292612?f=rss",
+    "https://huggingface.co/blog/ibm-research/programmatic-inference"
   ],
   "ai_index": 17,
   "tech_index": 17,
-  "category": "ai"
+  "category": "tech"
 }
