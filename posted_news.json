@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.eetimes.com/tsmcs-3-nm-ramp-looks-different-in-historical-context/",
     "https://www.theverge.com/ai-artificial-intelligence/1002779/openai-dots-meta-muse-ai-agents-hardware-devices",
     "https://www.extremetech.com/gaming/could-sony-japans-anti-scalper-technique-actually-protect-the-ps5-pro",
     "https://habr.com/ru/articles/1088796/?utm_campaign=1088796&utm_source=habrahabr&utm_medium=rss",
@@ -499,9 +498,10 @@
     "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators",
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
     "https://36kr.com/p/4111778880292612?f=rss",
-    "https://huggingface.co/blog/ibm-research/programmatic-inference"
+    "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "https://36kr.com/p/4114341211768323?f=rss"
   ],
-  "ai_index": 17,
-  "tech_index": 17,
-  "category": "tech"
+  "ai_index": 18,
+  "tech_index": 18,
+  "category": "ai"
 }
