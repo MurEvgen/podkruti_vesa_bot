@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://habr.com/ru/articles/1088768/?utm_campaign=1088768&utm_source=habrahabr&utm_medium=rss",
     "https://phys.org/news/2026-09-border-entry-reveals-gap-international.html",
     "https://pandaily.com/ymtc-micron-munich-injunctions-3d-nand-utility-models",
     "https://spectrum.ieee.org/ieee-technical-field-awards-2027",
@@ -499,9 +498,10 @@
     "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
     "https://www.ithome.com/1/043/185.htm",
     "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "https://openai.com/index/global-post-election-report"
   ],
   "ai_index": 0,
   "tech_index": 0,
-  "category": "ai"
+  "category": "tech"
 }
