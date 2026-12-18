@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.qbitai.com/2026/09/499654.html",
     "https://3dnews.ru/1149297",
     "https://www.infoq.cn/article/M6BRTrsyJvUg8y0M0kyh?utm_source=rss&utm_medium=article",
     "https://www.ixbt.com/news/2026/10/01/439386-altman-i-amodei-propustiat-slusaniia-v-senate-avstralii-po-ii.html",
@@ -499,9 +498,10 @@
     "https://openai.com/index/global-post-election-report",
     "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+    "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
   ],
   "ai_index": 2,
   "tech_index": 2,
-  "category": "ai"
+  "category": "tech"
 }
