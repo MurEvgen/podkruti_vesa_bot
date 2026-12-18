@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://spectrum.ieee.org/ieee-technical-field-awards-2027",
     "https://www.qbitai.com/2026/09/499654.html",
     "https://3dnews.ru/1149297",
     "https://www.infoq.cn/article/M6BRTrsyJvUg8y0M0kyh?utm_source=rss&utm_medium=article",
@@ -499,9 +498,10 @@
     "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "https://openai.com/index/global-post-election-report",
     "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
   ],
-  "ai_index": 1,
-  "tech_index": 1,
-  "category": "tech"
+  "ai_index": 2,
+  "tech_index": 2,
+  "category": "ai"
 }
