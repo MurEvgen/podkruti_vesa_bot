@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.ixbt.com/news/2026/10/01/439386-altman-i-amodei-propustiat-slusaniia-v-senate-avstralii-po-ii.html",
     "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
     "https://www.chinatechnews.com/2026/10/01/129971-beijing-solicits-bids-for-major-quantum-hardware-initiative-to-accelerate-tech-autonomy",
     "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
@@ -499,9 +498,10 @@
     "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
     "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706"
   ],
-  "ai_index": 3,
-  "tech_index": 3,
-  "category": "tech"
+  "ai_index": 4,
+  "tech_index": 4,
+  "category": "ai"
 }
