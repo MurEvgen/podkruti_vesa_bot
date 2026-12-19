@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.infoq.cn/article/M6BRTrsyJvUg8y0M0kyh?utm_source=rss&utm_medium=article",
     "https://www.ixbt.com/news/2026/10/01/439386-altman-i-amodei-propustiat-slusaniia-v-senate-avstralii-po-ii.html",
     "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
     "https://www.chinatechnews.com/2026/10/01/129971-beijing-solicits-bids-for-major-quantum-hardware-initiative-to-accelerate-tech-autonomy",
@@ -499,9 +498,10 @@
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
     "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816"
+    "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
   ],
   "ai_index": 3,
   "tech_index": 3,
-  "category": "ai"
+  "category": "tech"
 }
