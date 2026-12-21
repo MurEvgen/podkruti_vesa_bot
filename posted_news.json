@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://the-decoder.com/openai-and-synopsys-team-up-to-build-an-ai-model-that-designs-chips-like-a-seasoned-engineer/",
     "https://www.ithome.com/1/009/055.htm",
     "https://arxiv.org/abs/2609.38282",
     "http://www.geekpark.net/news/372065",
@@ -499,9 +498,10 @@
     "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
     "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
     "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/"
+    "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
   ],
   "ai_index": 8,
   "tech_index": 8,
-  "category": "ai"
+  "category": "tech"
 }
