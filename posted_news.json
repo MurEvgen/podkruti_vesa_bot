@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://arxiv.org/abs/2609.38282",
     "http://www.geekpark.net/news/372065",
     "https://openai.com/index/helping-small-businesses-put-ai-to-work",
     "https://techcrunch.com/2026/09/30/google-releases-gemini-4-argon-called-its-most-powerful-model-yet/",
@@ -499,9 +498,10 @@
     "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
     "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-    "https://www.extremetech.com/computing/this-brand-new-300-rx-9050-barely-beats-an-rtx-2070"
+    "https://www.extremetech.com/computing/this-brand-new-300-rx-9050-barely-beats-an-rtx-2070",
+    "https://neurohive.io/ru/novosti/finerich-27b/"
   ],
   "ai_index": 9,
   "tech_index": 9,
-  "category": "ai"
+  "category": "tech"
 }
