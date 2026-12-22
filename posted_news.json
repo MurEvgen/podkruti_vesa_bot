@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://deepmind.google/blog/introducing-synthid-bio/",
     "https://arstechnica.com/science/2026/09/dinosaur-killing-impact-crater-might-have-been-teeming-with-life/",
     "https://arxiv.org/abs/2609.38288",
     "https://tech.eu/2026/10/01/hostile-threat-warning-startup-osavul-raises-8-5m/",
@@ -499,9 +498,10 @@
     "https://neurohive.io/ru/novosti/finerich-27b/",
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
     "https://habr.com/ru/companies/runity/articles/1123534/?utm_campaign=1123534&utm_source=habrahabr&utm_medium=rss",
-    "https://phys.org/news/2026-12-ancestor-complex-modern-protist-cellular.html"
+    "https://phys.org/news/2026-12-ancestor-complex-modern-protist-cellular.html",
+    "https://pandaily.com/kunlun-tech-mureka-v9-6-ai-music-model-artificial-analysis-vocal-chart"
   ],
   "ai_index": 11,
   "tech_index": 11,
-  "category": "ai"
+  "category": "tech"
 }
