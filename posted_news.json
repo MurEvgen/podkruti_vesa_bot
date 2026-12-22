@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://openai.com/index/helping-small-businesses-put-ai-to-work",
     "https://techcrunch.com/2026/09/30/google-releases-gemini-4-argon-called-its-most-powerful-model-yet/",
     "https://deepmind.google/blog/introducing-synthid-bio/",
     "https://arstechnica.com/science/2026/09/dinosaur-killing-impact-crater-might-have-been-teeming-with-life/",
@@ -499,9 +498,10 @@
     "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
     "https://www.extremetech.com/computing/this-brand-new-300-rx-9050-barely-beats-an-rtx-2070",
     "https://neurohive.io/ru/novosti/finerich-27b/",
-    "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+    "https://habr.com/ru/companies/runity/articles/1123534/?utm_campaign=1123534&utm_source=habrahabr&utm_medium=rss"
   ],
   "ai_index": 10,
   "tech_index": 10,
-  "category": "ai"
+  "category": "tech"
 }
