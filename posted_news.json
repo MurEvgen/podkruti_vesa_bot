@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://arxiv.org/abs/2609.38288",
     "https://tech.eu/2026/10/01/hostile-threat-warning-startup-osavul-raises-8-5m/",
     "https://techcrunch.com/2026/09/30/valor-atreides-and-sequoia-back-ai-startup-flow-engineering-at-750m-valuation/",
     "https://www.theregister.com/public-sector/2026/10/01/sopra-steria-widens-legal-challenge-to-capitas-whitehall-outsourcing-deal/5300051",
@@ -499,9 +498,10 @@
     "https://habr.com/ru/companies/runity/articles/1123534/?utm_campaign=1123534&utm_source=habrahabr&utm_medium=rss",
     "https://phys.org/news/2026-12-ancestor-complex-modern-protist-cellular.html",
     "https://pandaily.com/kunlun-tech-mureka-v9-6-ai-music-model-artificial-analysis-vocal-chart",
-    "https://spectrum.ieee.org/recurrent-neural-network"
+    "https://spectrum.ieee.org/recurrent-neural-network",
+    "https://www.qbitai.com/2026/12/519067.html"
   ],
   "ai_index": 12,
   "tech_index": 12,
-  "category": "ai"
+  "category": "tech"
 }
