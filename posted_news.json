@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://hackaday.com/2026/10/01/the-whole-computer-is-vim/",
     "https://www.theverge.com/tech/1002980/google-gemini-4-argon",
     "https://www.therobotreport.com/anybotics-launches-shift-streamline-robot-fleet-operations-scale-autonomous-inspections/",
     "https://techcrunch.com/2026/10/01/hearing-tech-startup-legato-launches-its-ai-hearing-glasses/",
@@ -499,9 +498,10 @@
     "https://3dnews.ru/1153026/google-otedaet-rinok-u-nvidia-spetsializirovannie-iichipi-obgonyat-gpu-uge-v-nastupayushchem-godu",
     "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&utm_medium=article",
     "https://www.ixbt.com/news/2026/12/24/vladelcev-svezix-galaxy-s26-ostavili-za-bortom-radi-prodaz-novinok-podvodnoe-video-4k-60-ks-v-rezime-ocean-mode-stanet-ekskliuzivom-lineiki-galaxy-s27.html",
-    "https://openai.com/index/animating-worlds"
+    "https://openai.com/index/animating-worlds",
+    "https://www.chinatechnews.com/2026/12/23/135766-investor-and-robotics-executive-highlight-chinas-deployment-edge-and-household-hurdles-for-embodied-ai"
   ],
-  "ai_index": 14,
-  "tech_index": 14,
-  "category": "tech"
+  "ai_index": 15,
+  "tech_index": 15,
+  "category": "ai"
 }
