@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.theverge.com/tech/1003068/elon-musk-grokipedia-v-0-3-spacexai",
     "https://hackaday.com/2026/10/01/the-whole-computer-is-vim/",
     "https://www.theverge.com/tech/1002980/google-gemini-4-argon",
     "https://www.therobotreport.com/anybotics-launches-shift-streamline-robot-fleet-operations-scale-autonomous-inspections/",
@@ -499,9 +498,10 @@
     "https://www.qbitai.com/2026/12/519067.html",
     "https://3dnews.ru/1153026/google-otedaet-rinok-u-nvidia-spetsializirovannie-iichipi-obgonyat-gpu-uge-v-nastupayushchem-godu",
     "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&utm_medium=article",
-    "https://www.ixbt.com/news/2026/12/24/vladelcev-svezix-galaxy-s26-ostavili-za-bortom-radi-prodaz-novinok-podvodnoe-video-4k-60-ks-v-rezime-ocean-mode-stanet-ekskliuzivom-lineiki-galaxy-s27.html"
+    "https://www.ixbt.com/news/2026/12/24/vladelcev-svezix-galaxy-s26-ostavili-za-bortom-radi-prodaz-novinok-podvodnoe-video-4k-60-ks-v-rezime-ocean-mode-stanet-ekskliuzivom-lineiki-galaxy-s27.html",
+    "https://openai.com/index/animating-worlds"
   ],
   "ai_index": 14,
   "tech_index": 14,
-  "category": "ai"
+  "category": "tech"
 }
