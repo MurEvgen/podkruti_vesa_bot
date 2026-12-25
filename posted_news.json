@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.therobotreport.com/anybotics-launches-shift-streamline-robot-fleet-operations-scale-autonomous-inspections/",
     "https://techcrunch.com/2026/10/01/hearing-tech-startup-legato-launches-its-ai-hearing-glasses/",
     "https://semiengineering.com/the-hidden-challenges-of-edge-ai-design/",
     "https://techcrunch.com/2026/10/01/photon-held-a-funeral-for-mobile-apps-now-it-has-4-5m-to-help-replace-them-with-agents/",
@@ -499,9 +498,10 @@
     "https://www.ixbt.com/news/2026/12/24/vladelcev-svezix-galaxy-s26-ostavili-za-bortom-radi-prodaz-novinok-podvodnoe-video-4k-60-ks-v-rezime-ocean-mode-stanet-ekskliuzivom-lineiki-galaxy-s27.html",
     "https://openai.com/index/animating-worlds",
     "https://www.chinatechnews.com/2026/12/23/135766-investor-and-robotics-executive-highlight-chinas-deployment-edge-and-household-hurdles-for-embodied-ai",
-    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026"
   ],
-  "ai_index": 15,
-  "tech_index": 15,
-  "category": "tech"
+  "ai_index": 16,
+  "tech_index": 16,
+  "category": "ai"
 }
