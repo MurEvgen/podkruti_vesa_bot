@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.extremetech.com/internet/the-front-page-of-the-internet-is-killing-rss-feeds",
     "https://neurohive.io/ru/gotovye-prilozhenija/agregatory-nejrosetej-chto-eto-i-zachem-oni-nuzhny-rossiyanam/",
     "https://www.tomshardware.com/desktops/mini-pcs/first-intel-panther-lake-mini-pc-cooled-with-solid-state-airjet-tech-operates-at-less-than-21-dba-aaeon-claims-its-fanless-up-xtreme-ptl-edge-air-is-also-slimmer-lighter-than-actively-cooled-rivals",
     "https://habr.com/ru/articles/1088780/?utm_campaign=1088780&utm_source=habrahabr&utm_medium=rss",
@@ -499,9 +498,10 @@
     "http://go.rss.sina.com.cn/redirect.php?url=http://tech.sina.com.cnhttps://tech.sina.com.cn/roll/2018-09-23/doc-ifxeuwwr7454098.shtml",
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "https://36kr.com/p/4128351926904585?f=rss",
-    "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+    "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+    "https://www.ithome.com/1/047/992.htm"
   ],
-  "ai_index": 18,
-  "tech_index": 18,
-  "category": "tech"
+  "ai_index": 19,
+  "tech_index": 19,
+  "category": "ai"
 }
