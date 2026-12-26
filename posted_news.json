@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.theverge.com/ai-artificial-intelligence/1003399/meta-openai-ai-agents-muse-dots-battle",
     "https://www.extremetech.com/internet/the-front-page-of-the-internet-is-killing-rss-feeds",
     "https://neurohive.io/ru/gotovye-prilozhenija/agregatory-nejrosetej-chto-eto-i-zachem-oni-nuzhny-rossiyanam/",
     "https://www.tomshardware.com/desktops/mini-pcs/first-intel-panther-lake-mini-pc-cooled-with-solid-state-airjet-tech-operates-at-less-than-21-dba-aaeon-claims-its-fanless-up-xtreme-ptl-edge-air-is-also-slimmer-lighter-than-actively-cooled-rivals",
@@ -499,9 +498,10 @@
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
     "http://go.rss.sina.com.cn/redirect.php?url=http://tech.sina.com.cnhttps://tech.sina.com.cn/roll/2018-09-23/doc-ifxeuwwr7454098.shtml",
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "https://36kr.com/p/4128351926904585?f=rss"
+    "https://36kr.com/p/4128351926904585?f=rss",
+    "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
   ],
   "ai_index": 18,
   "tech_index": 18,
-  "category": "ai"
+  "category": "tech"
 }
