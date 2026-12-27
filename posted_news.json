@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://habr.com/ru/articles/1088780/?utm_campaign=1088780&utm_source=habrahabr&utm_medium=rss",
     "https://phys.org/news/2026-10-ultra-precise-coatings-power-generation.html",
     "https://pandaily.com/aisphere-pixverse-r2-real-time-world-model-omni-causal-ar",
     "https://spectrum.ieee.org/electricity-theft",
@@ -499,9 +498,10 @@
     "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
     "https://www.ithome.com/1/047/992.htm",
     "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1"
   ],
   "ai_index": 0,
   "tech_index": 0,
-  "category": "ai"
+  "category": "tech"
 }
