@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.infoq.cn/article/P5yCYKFiJfKAICrf8bfs?utm_source=rss&utm_medium=article",
     "https://www.ixbt.com/news/2026/10/02/439608-nvidia-vypustila-obnovlenie-dlia-gtx-1080-ti-i-drugix-staryx-videokart.html",
     "https://openai.com/index/the-eternal-complement",
     "https://www.chinatechnews.com/2026/10/02/130000-hikvision-fortifies-iot-security-protocols-as-western-sanctions-pressure-global-surveillance-giant",
@@ -499,9 +498,10 @@
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "https://tech.eu/2026/12/28/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/"
+    "https://tech.eu/2026/12/28/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "ai_index": 3,
   "tech_index": 3,
-  "category": "ai"
+  "category": "tech"
 }
