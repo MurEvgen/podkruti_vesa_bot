@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.chinatechnews.com/2026/10/02/130000-hikvision-fortifies-iot-security-protocols-as-western-sanctions-pressure-global-surveillance-giant",
     "https://huggingface.co/blog/allenai/olmocore3",
     "https://www.scmp.com/tech/tech-trends/article/3369466/china-leads-drone-patent-volume-us-matches-quality-start-ups-drive-innovation-study?utm_source=rss_feed",
     "https://the-decoder.com/nearly-half-of-test-subjects-mistook-tavus-ai-video-avatar-for-a-real-person-on-a-one-minute-call/",
@@ -499,9 +498,10 @@
     "https://tech.eu/2026/12/28/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/",
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
-    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+    "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/"
   ],
-  "ai_index": 4,
-  "tech_index": 4,
-  "category": "tech"
+  "ai_index": 5,
+  "tech_index": 5,
+  "category": "ai"
 }
