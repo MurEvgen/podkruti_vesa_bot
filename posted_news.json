@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://huggingface.co/blog/allenai/olmocore3",
     "https://www.scmp.com/tech/tech-trends/article/3369466/china-leads-drone-patent-volume-us-matches-quality-start-ups-drive-innovation-study?utm_source=rss_feed",
     "https://the-decoder.com/nearly-half-of-test-subjects-mistook-tavus-ai-video-avatar-for-a-real-person-on-a-one-minute-call/",
     "http://go.rss.sina.com.cn/redirect.php?url=http://tech.sina.com.cnhttps://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6915894.shtml",
@@ -499,9 +498,10 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
     "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-    "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/"
+    "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   ],
   "ai_index": 5,
   "tech_index": 5,
-  "category": "ai"
+  "category": "tech"
 }
