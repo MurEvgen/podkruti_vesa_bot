@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://www.ithome.com/1/009/226.htm",
     "https://techcrunch.com/2026/10/01/musks-ai-chatbot-grok-reportedly-encouraged-trump-to-capture-venezuelas-president/",
     "https://www.ithome.com/1/009/241.htm",
     "https://techcrunch.com/2026/10/01/chatgpt-can-now-virtually-try-on-clothes-for-you/",
@@ -499,9 +498,10 @@
     "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
     "https://arxiv.org/abs/2612.45468",
     "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/",
-    "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "https://www.eetimes.com/2026-in-review-readers-top-10-articles/"
   ],
-  "ai_index": 7,
-  "tech_index": 7,
-  "category": "tech"
+  "ai_index": 8,
+  "tech_index": 8,
+  "category": "ai"
 }
