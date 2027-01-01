@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "http://www.geekpark.net/news/372069",
     "https://openai.com/index/albertsons-reimagining-retail",
     "https://techcrunch.com/2026/10/01/robotaxi-operators-will-face-fines-for-blocking-first-responders/",
     "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
@@ -499,9 +498,10 @@
     "https://www.eetimes.com/2026-in-review-readers-top-10-articles/",
     "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
     "https://www.extremetech.com/mobile/no-internet-the-next-version-of-gemini-for-android-might-not-care",
-    "https://neurohive.io/ru/novosti/groovamusic/"
+    "https://neurohive.io/ru/novosti/groovamusic/",
+    "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide"
   ],
-  "ai_index": 9,
-  "tech_index": 9,
-  "category": "tech"
+  "ai_index": 10,
+  "tech_index": 10,
+  "category": "ai"
 }
