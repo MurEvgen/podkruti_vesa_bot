@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://techcrunch.com/2026/10/01/robotaxi-operators-will-face-fines-for-blocking-first-responders/",
     "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
     "https://arstechnica.com/science/2026/10/venus-mysterious-haze-is-actually-cosmic-dust/",
     "https://arxiv.org/abs/2610.00010",
@@ -499,9 +498,10 @@
     "https://www.extremetech.com/mobile/no-internet-the-next-version-of-gemini-for-android-might-not-care",
     "https://neurohive.io/ru/novosti/groovamusic/",
     "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide",
-    "https://habr.com/ru/articles/1127510/?utm_campaign=1127510&utm_source=habrahabr&utm_medium=rss"
+    "https://habr.com/ru/articles/1127510/?utm_campaign=1127510&utm_source=habrahabr&utm_medium=rss",
+    "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
   ],
-  "ai_index": 10,
-  "tech_index": 10,
-  "category": "tech"
+  "ai_index": 11,
+  "tech_index": 11,
+  "category": "ai"
 }
