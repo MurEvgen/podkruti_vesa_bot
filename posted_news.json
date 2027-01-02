@@ -1,6 +1,5 @@
 {
   "posted_links": [
-    "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
     "https://arstechnica.com/science/2026/10/venus-mysterious-haze-is-actually-cosmic-dust/",
     "https://arxiv.org/abs/2610.00010",
     "https://tech.eu/2026/10/01/snyk-laid-off-over-200-employees-revenues-top-300m/",
@@ -499,9 +498,10 @@
     "https://neurohive.io/ru/novosti/groovamusic/",
     "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide",
     "https://habr.com/ru/articles/1127510/?utm_campaign=1127510&utm_source=habrahabr&utm_medium=rss",
-    "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+    "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+    "https://pandaily.com/china-unicom-yuanjing-computing-tencent-workbuddy-model-access"
   ],
   "ai_index": 11,
   "tech_index": 11,
-  "category": "ai"
+  "category": "tech"
 }
